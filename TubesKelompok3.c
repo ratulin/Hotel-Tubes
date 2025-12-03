@@ -16,4 +16,8 @@ struct DataHotel{
     float harga[3];
 };
 
+int main(){
+    printf("hi");
+}
+
 
